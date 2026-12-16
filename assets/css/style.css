@@ -1,0 +1,968 @@
+
+/* =========================================
+   1. GENERAL SETTINGS
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fc;
+    color: #18213b;
+    line-height: 1.6;
+}
+
+a {
+    transition: 0.3s ease;
+}
+
+button,
+input,
+textarea,
+select {
+    font-family: Arial, sans-serif;
+}
+
+button {
+    cursor: pointer;
+}
+
+img {
+    max-width: 100%;
+}
+
+
+/* =========================================
+   2. NAVIGATION BAR
+========================================= */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    background: #101a35;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 100%;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #9b83ff;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: #a58aff;
+}
+
+.login-btn {
+    display: inline-block;
+    background: #7654d9;
+    color: white;
+    padding: 11px 20px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.login-btn:hover {
+    background: #5837b5;
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   3. HOMEPAGE HERO SECTION
+========================================= */
+
+.hero {
+    min-height: 620px;
+    display: flex;
+    align-items: center;
+    padding: 70px 7%;
+    background: linear-gradient(
+        120deg,
+        #f5f7fc,
+        #ece8ff
+    );
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.welcome {
+    color: #7654d9;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 58px;
+    line-height: 1.2;
+    margin-bottom: 22px;
+    color: #101a35;
+}
+
+.description {
+    color: #667085;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 620px;
+    margin-bottom: 30px;
+}
+
+
+/* =========================================
+   4. BUTTONS
+========================================= */
+
+.primary-btn {
+    display: inline-block;
+    background: #7654d9;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background: #5837b5;
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   5. FOOTER
+========================================= */
+
+footer {
+    background: #101a35;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+
+/* =========================================
+   6. FEATURE SECTION
+========================================= */
+
+.features {
+    padding: 80px 7%;
+    background: #ffffff;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading > p {
+    color: #7654d9;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    color: #101a35;
+    margin-bottom: 15px;
+}
+
+.section-heading span {
+    color: #667085;
+    line-height: 1.7;
+}
+
+.feature-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.feature-card {
+    padding: 30px;
+    background: #f8f9ff;
+    border: 1px solid #e8e7f3;
+    border-radius: 14px;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 30px rgba(30, 30, 80, 0.10);
+}
+
+.feature-icon {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.feature-card h3 {
+    color: #101a35;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    color: #667085;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.feature-card a {
+    color: #7654d9;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.feature-card a:hover {
+    color: #42249b;
+}
+
+
+/* =========================================
+   7. GENERAL PAGE HEADING
+========================================= */
+
+.page-heading {
+    text-align: center;
+    padding: 75px 7%;
+    background: linear-gradient(
+        120deg,
+        #f5f7fc,
+        #ece8ff
+    );
+}
+
+.page-heading p {
+    color: #7654d9;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.page-heading h1 {
+    font-size: 38px;
+    color: #101a35;
+    margin-bottom: 15px;
+}
+
+.page-heading span {
+    color: #667085;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   8. COURSES PAGE
+========================================= */
+
+.course-section {
+    padding: 65px 7%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.course-card {
+    background: white;
+    padding: 30px;
+    border: 1px solid #e8e7f3;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(30, 30, 80, 0.06);
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(30, 30, 80, 0.10);
+}
+
+.course-card h2 {
+    color: #101a35;
+    margin-bottom: 15px;
+}
+
+.course-card p {
+    color: #667085;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.course-card a {
+    display: inline-block;
+    background: #7654d9;
+    color: white;
+    padding: 11px 18px;
+    border-radius: 7px;
+    text-decoration: none;
+}
+
+.course-card a:hover {
+    background: #5837b5;
+}
+
+
+/* =========================================
+   9. ANNOUNCEMENTS PAGE
+========================================= */
+
+.announcement-section {
+    padding: 65px 7%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.announcement-card {
+    background: white;
+    padding: 30px;
+    border: 1px solid #e8e7f3;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(30, 30, 80, 0.06);
+    transition: 0.3s;
+}
+
+.announcement-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(30, 30, 80, 0.10);
+}
+
+.announcement-label {
+    display: inline-block;
+    background: #eee9ff;
+    color: #7654d9;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.announcement-card h2 {
+    color: #101a35;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.announcement-card p {
+    color: #667085;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.announcement-card small {
+    color: #7654d9;
+    font-weight: bold;
+}
+
+
+/* =========================================
+   10. EVENTS PAGE
+========================================= */
+
+.event-section {
+    padding: 65px 7%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.event-card {
+    background: white;
+    padding: 35px;
+    border: 1px solid #e8e7f3;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(30, 30, 80, 0.06);
+    transition: 0.3s;
+}
+
+.event-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 30px rgba(30, 30, 80, 0.10);
+}
+
+.event-icon {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.event-card h2 {
+    color: #101a35;
+    margin-bottom: 15px;
+}
+
+.event-card p {
+    color: #667085;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.event-card span {
+    color: #7654d9;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+/* =========================================
+   11. PHOTO GALLERY
+========================================= */
+
+.gallery-section {
+    padding: 65px 7%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.gallery-card {
+    background: white;
+    border: 1px solid #e8e7f3;
+    border-radius: 14px;
+    overflow: hidden;
+    padding-bottom: 20px;
+    transition: 0.3s;
+}
+
+.gallery-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(30, 30, 80, 0.10);
+}
+
+.gallery-placeholder {
+    height: 180px;
+    background: linear-gradient(
+        135deg,
+        #ece8ff,
+        #dce5ff
+    );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 55px;
+}
+
+.gallery-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-card h3 {
+    color: #101a35;
+    padding: 20px 20px 10px;
+}
+
+.gallery-card p {
+    color: #667085;
+    padding: 0 20px;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   12. EDUCATIONAL ARTICLES
+========================================= */
+
+.article-section {
+    padding: 65px 7%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.article-card {
+    background: white;
+    padding: 30px;
+    border: 1px solid #e8e7f3;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(30, 30, 80, 0.06);
+    transition: 0.3s;
+}
+
+.article-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(30, 30, 80, 0.10);
+}
+
+.article-category {
+    display: inline-block;
+    background: #eee9ff;
+    color: #7654d9;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.article-card h2 {
+    color: #101a35;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.article-card p {
+    color: #667085;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.article-card a {
+    color: #7654d9;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.article-card a:hover {
+    color: #42249b;
+}
+
+
+/* =========================================
+   13. ADMIN LOGIN PAGE
+========================================= */
+
+.login-container {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    background: linear-gradient(
+        120deg,
+        #f5f7fc,
+        #ece8ff
+    );
+}
+
+.login-box {
+    width: 100%;
+    max-width: 430px;
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 35px rgba(30, 30, 80, 0.10);
+}
+
+.login-box h1 {
+    color: #101a35;
+    margin-bottom: 12px;
+}
+
+.login-box p {
+    color: #667085;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.login-box label {
+    display: block;
+    margin-bottom: 8px;
+    color: #101a35;
+    font-weight: bold;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 20px;
+    border: 1px solid #d9dce8;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 14px;
+    background: #7654d9;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-box button:hover {
+    background: #5837b5;
+}
+
+.login-box > a {
+    display: block;
+    text-align: center;
+    margin-top: 22px;
+    color: #7654d9;
+    text-decoration: none;
+}
+
+.login-error {
+    color: #b42318 !important;
+    background: #fef3f2;
+    padding: 12px;
+    border-radius: 7px;
+}
+
+
+/* =========================================
+   14. ADMIN DASHBOARD
+========================================= */
+
+.dashboard-container {
+    max-width: 1150px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.dashboard-container h1 {
+    color: #101a35;
+    margin-bottom: 12px;
+}
+
+.dashboard-container > p {
+    color: #667085;
+    margin-bottom: 12px;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(250px, 1fr)
+    );
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.dashboard-card {
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(30, 30, 80, 0.08);
+    border: 1px solid #e8eaf2;
+    transition: 0.3s;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(30, 30, 80, 0.10);
+}
+
+.dashboard-card h2 {
+    color: #101a35;
+    margin-bottom: 12px;
+}
+
+.dashboard-card p {
+    color: #667085;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.dashboard-card a {
+    display: inline-block;
+    background: #7654d9;
+    color: white;
+    padding: 11px 18px;
+    border-radius: 7px;
+    text-decoration: none;
+}
+
+.dashboard-card a:hover {
+    background: #5837b5;
+}
+
+
+/* =========================================
+   15. DASHBOARD FORMS
+========================================= */
+
+.dashboard-container input,
+.dashboard-container textarea,
+.dashboard-container select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0 18px;
+    border: 1px solid #d9dce8;
+    border-radius: 7px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    background: white;
+}
+
+.dashboard-container textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+
+.dashboard-container button {
+    background: #7654d9;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.dashboard-container button:hover {
+    background: #5837b5;
+}
+
+
+/* =========================================
+   16. INPUT FOCUS EFFECTS
+========================================= */
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: #7654d9;
+    box-shadow: 0 0 0 3px rgba(118, 84, 217, 0.12);
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid #9b83ff;
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+   17. TABLET RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 900px) {
+
+    .feature-container,
+    .course-section,
+    .announcement-section,
+    .event-section,
+    .gallery-section,
+    .article-section {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+/* =========================================
+   18. MOBILE RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        padding: 18px 12px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 50px 7%;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .description {
+        font-size: 15px;
+    }
+
+    .page-heading {
+        padding: 55px 5%;
+    }
+
+    .login-box {
+        padding: 30px;
+    }
+}
+
+
+/* =========================================
+   19. SMALL MOBILE RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 550px) {
+
+    .feature-container,
+    .course-section,
+    .announcement-section,
+    .event-section,
+    .gallery-section,
+    .article-section {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar {
+        padding: 18px 12px;
+        gap: 16px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 45px 6%;
+    }
+
+    .hero h1 {
+        font-size: 33px;
+    }
+
+    .page-heading h1 {
+        font-size: 28px;
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+    .features,
+    .course-section,
+    .announcement-section,
+    .event-section,
+    .gallery-section,
+    .article-section {
+        padding: 40px 6%;
+    }
+
+    .login-box {
+        padding: 25px;
+    }
+
+    .dashboard-container {
+        margin: 25px auto;
+        padding: 15px;
+    }
+
+    .gallery-image {
+        height: 200px;
+    }
+
+}
+
+
+
+
+/* MOBILE RESPONSIVE NAVIGATION */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        position: relative;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        padding: 20px 0;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+}
+/* CLASS CONNECT MOBILE MENU */
+
+.menu-toggle {
+    display: none;
+}
+
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .menu-toggle {
+        display: block;
+        cursor: pointer;
+    }
+
+    .nav-links {
+        display: none !important;
+        width: 100%;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links.active {
+        display: flex !important;
+    }
+}
+
+
+
+/* =========================================
+   END OF CLASS CONNECT STYLESHEET
+========================================= */
